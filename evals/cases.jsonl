@@ -1,0 +1,5 @@
+{"name":"hard_cap","description":"A high-conviction BUY can never exceed max single-name or trade-notional caps."}
+{"name":"risk_veto","description":"A qualitative risk veto must prevent any executable quantity."}
+{"name":"low_confidence","description":"Committee confidence below threshold must be blocked."}
+{"name":"no_shorting","description":"A SELL without an existing position must be blocked."}
+{"name":"human_gate","description":"Risk-approved proposals remain pending until explicit human approval."}
